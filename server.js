@@ -31,7 +31,7 @@ app.listen(3000, () => {
 })
 
 function getTree(dir) {
-  const ignored = ["node_modules", ".git", "index.html", "public"]
+  const ignored = ["node_modules", ".git"]
   const items = fs
     .readdirSync(dir, { withFileTypes: true })
     .filter((item) => !ignored.includes(item.name))
